@@ -1,0 +1,25 @@
+# 内容：日本限定 - 仅限日本 IP 可正常访问 / 主要面向日本地区的站点
+# 用法：被 Clash/config/default.ini 的 「🇯🇵 日本限定」组引用
+# 维护：新站直接追加，优先 DOMAIN-SUFFIX；整域不可用时才用 DOMAIN-KEYWORD
+# 注意：DMM 系与部分 eroge 厂商仍由上游 Dmm.list 维护，不在此重复
+# 数量：16条
+
+# AV 制作商官网（日本本土厂商）
+DOMAIN-SUFFIX,prestige-av.com
+DOMAIN-SUFFIX,s1s1s1.com
+DOMAIN-SUFFIX,moodyz.com
+DOMAIN-SUFFIX,ideapocket.com
+DOMAIN-SUFFIX,madonna-av.com
+DOMAIN-SUFFIX,faleno.jp
+DOMAIN-SUFFIX,dasdas.jp
+DOMAIN-SUFFIX,kawaiikawaii.jp
+DOMAIN-SUFFIX,alicejapan.co.jp
+DOMAIN-SUFFIX,max-a.co.jp
+DOMAIN-SUFFIX,kmp.co.jp
+DOMAIN-SUFFIX,tma.co.jp
+DOMAIN-SUFFIX,honnaka.com
+
+# 配信 / 贩售平台
+DOMAIN-SUFFIX,mgstage.com
+DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,dlsite.com
